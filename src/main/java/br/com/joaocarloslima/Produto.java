@@ -5,12 +5,6 @@ public class Produto {
     protected int tempoDeVida;
     protected int tempoDeCrescimento;
 
-    public boolean podeColher() {
-        if (tamanho == 4) {
-            return true;
-        }
-        return false;
-    }
     public int getTamanho() {
         return tamanho;
     }
